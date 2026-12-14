@@ -11,11 +11,17 @@ config_version=5
 [application]
 
 config/name="your digital companion"
+run/main_scene="uid://cmi2y2sfxivph"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
 [display]
 
+window/size/viewport_width=500
+window/size/viewport_height=500
+window/size/borderless=true
+window/size/always_on_top=true
+window/size/transparent=true
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
@@ -28,3 +34,4 @@ window/stretch/aspect="expand"
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+viewport/transparent_background=true

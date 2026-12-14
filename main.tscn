@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cmi2y2sfxivph"]
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_7dm0k"]
+load_path = "res://.godot/imported/icon.svg-218a8f2b3041327d8a5756f3a245f83b.ctex"
+
+[node name="Node2D" type="Node2D" unique_id=149443447]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1420013460]
+position = Vector2(277, 218)
+texture = SubResource("CompressedTexture2D_7dm0k")
